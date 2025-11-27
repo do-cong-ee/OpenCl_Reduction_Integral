@@ -8,14 +8,20 @@ __kernel void integral(
 // 실수 2 Total num 은 그냥선언? 
 {
 	
-    int gid = get_global_id(0);
+  
 	//전체 NDRange 에서 work item 의 0차원 위치.
-	int lid = get_local_id(0);
+	
 	//work group 내의 work item 의 상대적 위치 
-	int group_id = get_group_id(0);
+
 	//현재 work item 이 속한 work group 의 0차원 위치
-	int local_size = get_local_size(0);
+	
 	// work group 에 있는 work item 의 수 
+
+
+	int gid = get_global_id(0);
+	int lid = get_local_id(0);
+	int group_id = get_group_id(0);
+	int local_size = get_local_size(0);
 
 	double x = (double)gid / (double)TotalNum; //x 값의 위치
 	double fx = (3.0 * x * x + 2.0 * x + 1.0) * dx; //y값의 위치

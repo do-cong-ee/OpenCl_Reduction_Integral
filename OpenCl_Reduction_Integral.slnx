@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="OpenCl_Reduction_Integral.vcxproj" />
+  <Project Path="OpenCl_Reduction_Integral.vcxproj" Id="a43a132f-c296-4eb9-9bdf-d8055f7ceaf8" />
 </Solution>
